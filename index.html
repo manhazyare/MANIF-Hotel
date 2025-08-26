@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotels</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        h1,
+        h2,
+        h3 {
+            margin: 0;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        header {
+            background:
+                linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 41, 221, 0.5)),
+                url("https://images.pexels.com/photos/7575680/pexels-photo-7575680.jpeg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            color: white;
+            padding: 10px;
+
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .navbar ul {
+            display: flex;
+            list-style: none;
+            padding: 0;
+        }
+
+        .navbar ul li {
+            margin: 0 15px;
+        }
+
+        .hero {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .hero button {
+            margin: 10px;
+            background-color: blue;
+            color: white;
+        }
+
+        .facilities-section {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+
+        .facilities-section h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .facilities-grid .facility-card {
+            background-color: rgb(248, 248, 248);
+            border: 1px solid rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            box-shadow: 2px 5px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+        }
+
+        .popular-hotels {
+            padding: 10px 20px;
+            width: 80%;
+            margin: 0 auto;
+        }
+
+        .popular-hotels h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .popular-hotels p{
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 17px;
+        }
+
+        .hotels-card {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .popular-hotels .hotels-card .card {
+            background-color: aliceblue;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 2px 5px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, boxshaow 0.3s ease;
+        }
+
+        .popular-hotels .hotels-card .card:hover {
+            transform: scale(1.05);
+            box-shadow: 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .card-content p {
+            text-align: center;
+        }
+
+        .pricing-section {
+            padding: 10px 20px;
+            width: 80%;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .pricing-section .pricing-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .plan {
+            background-color: rgb(186, 226, 181);
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        .plan button {
+            background-color: blue;
+            color: white;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        .menu-toggle{
+            display: none;
+        }
+        @media(max-width:768px){
+            .navbar ul{
+                display: none;
+                flex-direction: column;
+                background-color: blue;
+                width: 100%;
+                position: absolute;
+                left: 0;
+                top: 60px;
+                z-index: 1000;
+            }
+            .navbar ul.show{
+                display: flex;
+            }
+             .menu-toggle{
+                display: block;
+                background-color: none;
+                border: none;
+                font-size: 1rem;
+             }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">MANIF Hotel</div>
+            <button class="menu-toggle">&#9776</button>
+            <uL>
+                <li>Home</li>
+                <li>Blog</li>
+                <li>Contact</li>
+                <li>Category</li>
+            </uL>
+        </nav>
+        <div class="hero">
+            <h1>Your Gateway to Comfort & Elegance in Westlands</h1>
+            <p>Located in the heart of Nairobi’s vibrant Westlands district, MANIF HOTEL blends modern luxury with warm
+                Kenyan hospitality. Whether you’re here for business or leisure, your comfort is our priority.
+
+            </p>
+            <button class="learn-more">Learn More</button>
+            <button class="book-now">Book Now</button>
+        </div>
+    </header>
+    <section class="facilities-section">
+        <h2>Services & Amenities</h2>
+        <p>We go beyond just accommodation to give you a complete stay</p>
+        <div class="facilities-grid">
+            <div class="facility-card">
+                <div class="facility-icon">💆‍♀️</div>
+                <div class="facility-icon">Spa & Wellness Center</div>
+                <p>
+                    Unwind and rejuvenate at our spa, where professional therapists offer soothing massages, beauty
+                    treatments, and wellness therapies designed to refresh your body and mind.
+                </p>
+            </div>
+            <div class="facility-card">
+                <div class="facility-icon">🏋️</div>
+                <div class="facility-icon">Modern Fitness Studio</div>
+                <p>
+                    Stay active during your stay with our fully equipped fitness studio, featuring modern gym equipment
+                    and a comfortable environment for all workout routines.
+                </p>
+            </div>
+            <div class="facility-card">
+                <div class="facility-icon">🧺</div>
+                <div class="facility-icon">Laundry & Dry Cleaning</div>
+                <p>
+                    Stay fresh and confident with our fast and efficient laundry and dry-cleaning service, available at
+                    your convenience throughout your stay.
+                </p>
+            </div>
+            <div class="facility-card">
+                <div class="facility-icon">🚗</div>
+                <div class="facility-icon">Secure Parking</div>
+                <p>
+                    Enjoy peace of mind knowing your vehicle is safe in our secure, on-site parking area monitored
+                    around the clock.
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="popular-hotels">
+        <h2>Rooms & Suites</h2>
+        <p>In-room Amenities: Free WiFi, Smart TV, Air Conditioning, Mini-bar, Room Service.</p>
+        <div class="hotels-card">
+            <div class="card">
+                <img src="https://images.pexels.com/photos/3293192/pexels-photo-3293192.jpeg">
+                <div class="card-content">
+                    <p>Modern comfort with all essential amenities</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg">
+                <div class="card-content">
+                    <p>Spacious and perfect for business travelers.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/21012301/pexels-photo-21012301.jpeg">
+                <div class="card-content">
+                    <p>Designed for comfort and convenience.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/33543626/pexels-photo-33543626.jpeg">
+                <div class="card-content">
+                    <p>Luxury at its finest with panoramic city views</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/33534275/pexels-photo-33534275.jpeg">
+                <div class="card-content">
+                    <p>Best for couples</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="pricing-section">
+        <h2>Pricing Plan</h2>
+        <div class=" pricing-grid">
+            <div class="plan">
+                <h3>Basic Plan</h3>
+                <p>Ksh 5,000 per Night</p>
+                <p>Cozy stay with essential amenities for comfort and relaxation.</p>
+                <button>Subscribe</button>
+            </div>
+            <div class="plan">
+                <h3>Intermediate Plan</h3>
+                <p>Ksh 15,000 per Night</p>
+                <p>Spacious rooms with added luxury, ideal for business or leisure.</p>
+                <button>Subscribe</button>
+            </div>
+            <div class="plan">
+                <h3>Pro Plan</h3>
+                <p>Ksh 25,000 per Night</p>
+                <p>Premium suite with top-class services and exclusive personalized care.</p>
+                <button>Subscribe</button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <h2>MANIF HOTEL – Nairobi Westlands</h2>
+        <p>Your comfort, our priority</p>
+        <p>© 2025 MANIF HOTEL – All Rights Reserved | Privacy Policy | Terms & Conditions</p>
+    </footer>
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navbar = document.querySelector('.navbar ul');
+
+        menuToggle.addEventListener('click', () => {
+            navbar.classList.toggle('show');
+        });
+    </script>
+</body>
+
+</html>
